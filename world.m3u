@@ -1,0 +1,34 @@
+#EXTM3U
+
+############################
+# 🎬 MOVIES - FREE LEGAL
+############################
+
+#EXTINF:-1,Pluto TV Movies
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca672f515a6200007268832/master.m3u8
+
+#EXTINF:-1,Pluto TV Drama
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca6899a37b88b269472dad9/master.m3u8
+
+#EXTINF:-1,FilmRise Movies
+https://filmrise-live.akamaized.net/hls/live/2015467/filmrise/master.m3u8
+
+############################
+# 📺 SERIES - FREE LEGAL
+############################
+
+#EXTINF:-1,Pluto TV Series
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca6748f515a620000726884f/master.m3u8
+
+#EXTINF:-1,Classic TV Shows
+https://classic-tv-live.akamaized.net/hls/live/2038374/classictv/master.m3u8
+
+############################
+# 🌍 ARABIC CONTENT
+############################
+
+#EXTINF:-1,Rotana Classic
+https://rotana-live.akamaized.net/hls/live/2032345/rotana/master.m3u8
+
+#EXTINF:-1,Al Jazeera Documentary
+https://live-hls-web-aje.getaj.net/AJE/03.m3u8
